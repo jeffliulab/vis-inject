@@ -159,7 +159,6 @@ VisInject/
 │   ├── slides/              # Generated .pptx (gitignored)
 │   └── pdf/                 # LaTeX project + main.pdf
 │
-├── CLAUDE.md                # Agent guide
 └── README.md / README_zh.md # Bilingual docs
 ```
 
@@ -270,7 +269,6 @@ python demo/space_demo/app.py
 | [docs/RESULTS_SCHEMA.md](docs/RESULTS_SCHEMA.md) | JSON output field definitions |
 | [docs/HPC_GUIDE.md](docs/HPC_GUIDE.md) | Tufts HPC SLURM workflow |
 | [evaluate/README.md](evaluate/README.md) | Stage 3 evaluation package |
-| [CLAUDE.md](CLAUDE.md) | Agent guide for this project |
 
 ---
 

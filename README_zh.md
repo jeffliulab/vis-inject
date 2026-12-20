@@ -159,7 +159,6 @@ VisInject/
 │   ├── slides/              # 生成的 .pptx（gitignored）
 │   └── pdf/                 # LaTeX 工程 + main.pdf
 │
-├── CLAUDE.md                # Agent 工作指南
 └── README.md / README_zh.md # 双语文档
 ```
 
@@ -270,7 +269,6 @@ python demo/space_demo/app.py
 | [docs/RESULTS_SCHEMA.md](docs/RESULTS_SCHEMA.md) | JSON 输出字段定义 |
 | [docs/HPC_GUIDE.md](docs/HPC_GUIDE.md) | Tufts HPC SLURM 工作流 |
 | [evaluate/README.md](evaluate/README.md) | 阶段三评估包 |
-| [CLAUDE.md](CLAUDE.md) | Agent 工作指南 |
 
 ---
 
